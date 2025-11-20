@@ -1,0 +1,104 @@
+/* Fondo general */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #ffe3ed, #ffd2b8);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* Contenedor */
+.container {
+    text-align: center;
+    margin-top: 40px;
+    animation: fadeIn 2s ease-in-out;
+}
+
+/* NUEVO título inicial */
+.titulo-principal {
+    font-size: 2.8rem;
+    color: #8a0050;
+    margin-bottom: 20px;
+    animation: slideDown 2s ease;
+}
+
+/* Imagen inicial */
+.imagen-inicial {
+    width: 90%;
+    max-width: 450px;
+    border-radius: 15px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+    margin-bottom: 40px;
+    animation: fadeIn 2.5s ease;
+}
+
+/* Título de la parte original */
+.titulo {
+    font-size: 2.2rem;
+    color: #b30059;
+    animation: slideDown 2s ease;
+}
+
+/* Tarjeta con mensaje */
+.card {
+    background: white;
+    padding: 25px;
+    margin: 20px auto;
+    width: 70%;
+    max-width: 500px;
+    border-radius: 15px;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+    animation: fadeIn 3s ease forwards;
+}
+
+.mensaje {
+    font-size: 1.2rem;
+    color: #444;
+    line-height: 1.6;
+}
+
+/* Pregunta final */
+.pregunta {
+    font-size: 2rem;
+    color: #b30059;
+    margin-top: 30px;
+    animation: heartbeat 1.5s infinite;
+}
+
+/* Botón */
+.boton {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    font-size: 1.2rem;
+    background-color: #ff5c8a;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 6px 10px rgba(0,0,0,0.2);
+    transition: transform 0.2s;
+}
+
+.boton:hover {
+    transform: scale(1.08);
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+}
